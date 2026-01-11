@@ -1,0 +1,2 @@
+Input: Transformers use [MASK] attention
+Output: transformers use self attention
